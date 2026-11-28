@@ -1,5 +1,10 @@
 # SEFI book manuscripts and source archive
 
+**SEFI Research — Scientific Engineering and Field Integration**
+
+Broad scientific and engineering research spanning computational physics, photonics, quantum information, scientific software, and applied engineering. The original Single Entity Field Interpretation is a specific research hypothesis within this broader program; its historical terminology and mathematical definitions are retained.
+
+
 Author: Jason D. Dutton.
 
 This archive preserves the early illustrated textbook, subsequent book drafts, operator notes, and sample chapters. These are author manuscripts and proposals, not independently validated physical results. The illustrated textbook is the author's earliest work; the later SEFI, GWFM, and DEFI journal manuscripts are subsequent developments.

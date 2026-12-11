@@ -18,6 +18,12 @@ This archive preserves the early illustrated textbook, subsequent book drafts, o
 
 Identical copies are stored once. Private publisher correspondence, forms, credentials, and unrelated career records are excluded. Existing source files were not changed. Public repository storage does not establish journal acceptance or replace earlier submission history.
 
+## Basic SEFI — Illustrated Edition
+
+[Read or download the illustrated edition (PDF)](books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI/SEFI%20-%20Illustrated%20Edition.pdf) — posted December 11, 2026. [Edition details and 21 illustrations](books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI/) · [Earlier editions and source files](books/Book%201%20Basic%20SEFI/README.md).
+
+The edition presents the original Single Entity Field Interpretation as an illustrated author manuscript. Earlier textbook files are preserved unchanged.
+
 ## Research synchronization - October 18, 2026
 
 - [Manuscript archive and author-review drafts](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/main/RESEARCH-UPDATE-2026-10-18.md).

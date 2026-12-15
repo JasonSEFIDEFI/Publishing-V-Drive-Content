@@ -10,6 +10,10 @@ This folder preserves the PDF and 21 accompanying PNG illustrations as supplied.
 
 [Earlier textbook files and book index](../README.md) remain available.
 
+## Open license
+
+The original textbook text and accompanying illustrations in this edition are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), to the extent the author holds applicable rights. See [LICENSE.md](LICENSE.md) for attribution, scope and exclusions.
+
 ## Illustrations
 
 - [Basic Sefi_ Cosmic Field Interpretation.png](Basic%20SEFI%20Images/Basic%20Sefi_%20Cosmic%20Field%20Interpretation.png)

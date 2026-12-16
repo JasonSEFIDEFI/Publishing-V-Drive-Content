@@ -6,7 +6,7 @@ The books document the conceptual origins of the research. They are intended for
 
 <p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Publishing-V-Drive-Content/9e351ddda4c42a418240174383727a07cae683bf/books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI/Basic%20SEFI%20Images/Cosmic%20Geometry%20Over%20the%20Farmhouse.png" alt="Conceptual illustrated-book scene of cosmic geometry" width="650"></p>
 
-*Conceptual illustration from the author manuscript; not an observational image.*
+*Conceptual illustration from the author manuscript; not an observational image. Artwork: Jason Duran Dutton, December 11 illustrated edition, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), unmodified.*
 
 ## Featured edition
 
@@ -23,3 +23,7 @@ For an academic assessment of the current results, begin with the [research prog
 
 ---
 [Previous README (preserved in Git history)](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/blob/9e351ddda4c42a418240174383727a07cae683bf/README.md). · [Research programme](https://github.com/JasonSEFIDEFI/Research)
+
+## Rights and attribution
+
+The December 11 illustrated edition is CC BY 4.0 to the extent of author-held rights; see its [edition license](books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI/LICENSE.md). Earlier books have no blanket license grant. [Rights, image credits and licensing](https://github.com/JasonSEFIDEFI/Research/blob/main/RIGHTS_AND_LICENSING.md).

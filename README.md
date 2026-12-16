@@ -1,37 +1,25 @@
-> **Start here — SEFI research programme:** [Purpose, research map, evidence and publication status](https://github.com/JasonSEFIDEFI/Research/blob/main/RESEARCH_PROGRAMME.md). This repository is one part of the wider independent programme; its specific claims and limitations are documented below.
+# SEFI | Books and illustrated manuscripts
 
-> **Current research — December 2026:** [Geometry-dependent quantum recovery: start here](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md). Includes exact results, frozen computational evidence and Windows/Linux/macOS reproduction instructions. Working research, not peer-reviewed or institutionally endorsed.
+Jason Duran Dutton — author manuscript archive
 
-# SEFI book manuscripts and source archive
+The books document the conceptual origins of the research. They are intended for readers who want to understand the original ideas and terminology; subsequent mathematical work must be evaluated using the current evidence separately.
 
-## Research context — December 2026
+<p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Publishing-V-Drive-Content/9e351ddda4c42a418240174383727a07cae683bf/books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI/Basic%20SEFI%20Images/Cosmic%20Geometry%20Over%20the%20Farmhouse.png" alt="Conceptual illustrated-book scene of cosmic geometry" width="650"></p>
 
-Early books preserve the conceptual origins; current research prioritizes exact constrained Hamiltonian mathematics and geometric realizability.
+*Conceptual illustration from the author manuscript; not an observational image.*
 
-[Current mathematical roadmap](https://github.com/JasonSEFIDEFI/SEFI-PY/pull/14) · [Published foundational milestone](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md)
+## Featured edition
 
+**[SEFI — Illustrated Edition (PDF)](books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI/SEFI%20-%20Illustrated%20Edition.pdf)**  
+Posted December 11, 2026 · [Edition details and 21 illustrations](books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI/README.md) · [Earlier editions](books/Book%201%20Basic%20SEFI/README.md)
 
-**SEFI Research — Scientific Engineering and Field Integration**
+The book presents the original Single Entity Field Interpretation and conceptual models. It is an author manuscript, not a peer-reviewed textbook or experimental validation of the proposed physics.
 
-Broad scientific and engineering research spanning computational physics, photonics, quantum information, scientific software, and applied engineering. The original Single Entity Field Interpretation is a specific research hypothesis within this broader program; its historical terminology and mathematical definitions are retained.
+## Archive
 
+[All books and source materials](books/) · [October 18 research update](RESEARCH-UPDATE-2026-10-18.md) · [Related scientific manuscripts](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts)
 
-Author: Jason D. Dutton.
+For an academic assessment of the current results, begin with the [research programme](https://github.com/JasonSEFIDEFI/Research) and [publication register](https://github.com/JasonSEFIDEFI/Research/blob/main/PUBLICATION_REGISTER.md).
 
-This archive preserves the early illustrated textbook, subsequent book drafts, operator notes, and sample chapters. These are author manuscripts and proposals, not independently validated physical results. The illustrated textbook is the author's earliest work; the later SEFI, GWFM, and DEFI journal manuscripts are subsequent developments.
-
-Identical copies are stored once. Private publisher correspondence, forms, credentials, and unrelated career records are excluded. Existing source files were not changed. Public repository storage does not establish journal acceptance or replace earlier submission history.
-
-## Basic SEFI — Illustrated Edition
-
-[Read or download the illustrated edition (PDF)](books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI/SEFI%20-%20Illustrated%20Edition.pdf) — posted December 11, 2026. [Edition details and 21 illustrations](books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI/) · [Earlier editions and source files](books/Book%201%20Basic%20SEFI/README.md).
-
-The edition presents the original Single Entity Field Interpretation as an illustrated author manuscript. Earlier textbook files are preserved unchanged.
-
-## Research synchronization - October 18, 2026
-
-- [Manuscript archive and author-review drafts](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/main/RESEARCH-UPDATE-2026-10-18.md).
-- [New simulations, assumptions, and reproducible calculations](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/main/research/2026-10-18).
-- [Book manuscripts and early source material](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content).
-
-These are research drafts and computational studies, not confirmations of new physics, a working propulsion engine, journal acceptance, or a doctoral award. Prior versions and submission history remain distinct. Existing draft pull requests are retained for review.
+---
+[Previous README (preserved in Git history)](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/blob/9e351ddda4c42a418240174383727a07cae683bf/README.md). · [Research programme](https://github.com/JasonSEFIDEFI/Research)
